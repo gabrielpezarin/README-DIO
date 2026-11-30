@@ -6,15 +6,14 @@ Compreender como ataques de força bruta e password spraying operam em diferente
 Configurar um laboratório isolado no VirtualBox com duas VMs em rede interna (Host-Only).
 Utilizar o medusa, nmap, enum4linux e clientes nativos para auditoria e validação de acesso.
 
-No VirtualBox, acesse Arquivo > Ferramentas > Gerenciador de Rede de Hospedeiro e crie/verifique uma rede Host-Only (ex.: 192.168.44.0/24 com DHCP habilitado ou IPs estáticos).
-Nas configurações de Rede da VM Kali Linux e da VM Metasploitable 2:
+No VirtualBox, acesse Arquivo > Ferramentas > Gerenciador de Rede de Hospedeiro e crie/verifique uma rede Host-Only.Nas configurações de Rede da VM Kali Linux e da VM Metasploitable 2:
 Adaptador 1: conectado em Placa exclusiva de hospedeiro (Host-Only Adapter).
 # para acessar o formulário web do dvwa 
 Identifique os IPs atribuídos dentro de cada VM e valide a conectividade e os serviços ativos a partir do Kali:
   # Descobrir IP da interface local
   "ip a"
 
-  # Validar conectividade com o alvo (substitua pelo IP da sua VM Metasploitable 2)
+  # Validar conectividade com o alvo:
   "ping -c 3 192.168.44.129"
 
   # Mapear portas e versões dos serviços alvo
